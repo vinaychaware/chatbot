@@ -1,0 +1,102 @@
+version: '3.1'
+
+stories:
+
+- story: happy path
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: mood_great
+  - action: utter_happy
+
+- story: sad path 1
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: mood_unhappy
+  - action: utter_cheer_up
+  - action: utter_did_that_help
+  - intent: affirm
+  - action: utter_happy
+
+- story: sad path 2
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: mood_unhappy
+  - action: utter_cheer_up
+  - action: utter_did_that_help
+  - intent: deny
+  - action: utter_goodbye
+
+- story: waste segregation learning path
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: learn_segregation_basics
+  - action: utter_segregation_intro
+  - intent: affirm
+  - action: action_training_start
+    entities:
+    - module_code: "WM101"
+  - intent: quiz_begin
+  - action: utter_quiz_start
+  - intent: quiz_submit
+  - action: action_quiz_submit
+
+- story: composting learning path
+  steps:
+  - intent: start_composting
+  - action: utter_composting_intro
+  - intent: affirm
+  - action: action_training_start
+    entities:
+    - module_code: "COMP201"
+
+- story: hazardous waste disposal
+  steps:
+  - intent: dispose_hazardous
+  - action: action_rag_answer
+
+- story: ULB rules inquiry
+  steps:
+  - intent: ulb_rules
+  - action: action_ulb_rules
+
+- story: waste item identification by text
+  steps:
+  - intent: identify_item_by_text
+  - action: action_rag_answer
+
+- story: waste item identification by image
+  steps:
+  - intent: identify_item_by_image
+  - action: action_vision_classify
+
+- story: direct quiz start
+  steps:
+  - intent: quiz_begin
+  - action: utter_quiz_start
+  - action: action_training_start
+    entities:
+    - module_code: "WM101"
+
+- story: general question handling
+  steps:
+  - intent: ask_question
+  - action: action_rag_answer
+
+- story: certificate request
+  steps:
+  - intent: certificate_request
+  - action: utter_certificate_info
+
+- story: bot challenge
+  steps:
+  - intent: bot_challenge
+  - action: utter_iamabot
+
+- story: goodbye
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye

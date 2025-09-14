@@ -1,0 +1,165 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// Enable pgvector extension
+generator vectorExtension {
+  provider = "prisma-client-js"
+  previewFeatures = ["postgresqlExtensions"]
+}
+
+enum Role {
+  CITIZEN
+  WORKER
+  ADMIN
+}
+
+model User {
+  id        String   @id @default(cuid())
+  name      String
+  email     String   @unique
+  password  String
+  role      Role     @default(CITIZEN)
+  points    Int      @default(0)
+  locale    String   @default("en-IN")
+  ulbCode   String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  
+  trainingLogs TrainingLog[]
+  badges       UserBadge[]
+  
+  @@map("users")
+}
+
+model TrainingModule {
+  id           String   @id @default(cuid())
+  code         String   @unique
+  title        String
+  description  String?
+  locale       String
+  durationMins Int
+  isActive     Boolean  @default(true)
+  order        Int      @default(0)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  
+  items   TrainingItem[]
+  quizzes TrainingQuiz[]
+  
+  @@map("training_modules")
+}
+
+model TrainingItem {
+  id       String @id @default(cuid())
+  moduleId String
+  kind     String // video, text, image, audio
+  title    String
+  contentMD String @db.Text
+  order    Int
+  
+  module TrainingModule @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+  
+  @@map("training_items")
+}
+
+model TrainingQuiz {
+  id        String  @id @default(cuid())
+  moduleId  String
+  question  String  @db.Text
+  options   Json    // Array of strings
+  answerIdx Int     // Correct answer index
+  rationale String? @db.Text
+  order     Int
+  
+  module TrainingModule @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+  
+  @@map("training_quizzes")
+}
+
+model TrainingLog {
+  id         String   @id @default(cuid())
+  userId     String
+  moduleCode String
+  score      Int
+  passed     Boolean
+  answers    Json?    // User answers for analysis
+  createdAt  DateTime @default(now())
+  
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  @@map("training_logs")
+}
+
+model Badge {
+  id          String @id @default(cuid())
+  code        String @unique
+  name        String
+  description String
+  icon        String
+  color       String
+  minPoints   Int    @default(0)
+  
+  userBadges UserBadge[]
+  
+  @@map("badges")
+}
+
+model UserBadge {
+  id        String   @id @default(cuid())
+  userId    String
+  badgeCode String
+  awardedAt DateTime @default(now())
+  
+  user  User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  badge Badge @relation(fields: [badgeCode], references: [code])
+  
+  @@unique([userId, badgeCode])
+  @@map("user_badges")
+}
+
+model FaqChunk {
+  id        String                 @id @default(cuid())
+  locale    String
+  ulbCode   String?
+  title     String
+  bodyMD    String                 @db.Text
+  embedding Unsupported("vector")?
+  metadata  Json?
+  createdAt DateTime               @default(now())
+  updatedAt DateTime               @updatedAt
+  
+  @@map("faq_chunks")
+}
+
+model UlbRule {
+  id        String   @id @default(cuid())
+  ulbCode   String
+  locale    String
+  title     String
+  rules     Json     // Timings, penalties, segregation rules
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  
+  @@unique([ulbCode, locale])
+  @@map("ulb_rules")
+}
+
+model Certificate {
+  id         String   @id @default(cuid())
+  userId     String
+  moduleCode String
+  fileUrl    String
+  verifyCode String   @unique
+  issuedAt   DateTime @default(now())
+  
+  @@map("certificates")
+}

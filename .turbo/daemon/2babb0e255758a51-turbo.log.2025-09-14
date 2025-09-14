@@ -1,0 +1,766 @@
+2025-09-14T12:09:55.826420Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo"), AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\daemon")}
+2025-09-14T12:09:55.826513Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:09:55.920758Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\1.cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\.turbo-cookie"), AnchoredSystemPathBuf(".turbo"), AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-09-14T12:09:55.920799Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:09:55.939372Z  WARN daemon_server: turborepo_lib::commands::daemon: daemon already running
+2025-09-14T12:09:57.018373Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:09:57.018415Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:09:57.126805Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:09:57.126835Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:09:57.220412Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:09:57.220446Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:09:57.423799Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:09:57.423830Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:09:57.522128Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:09:57.522201Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:09:57.715561Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:09:57.715591Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:09:58.023831Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:09:58.023861Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:09:58.422474Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:09:58.422506Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:09:58.616339Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:09:58.616364Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:09:59.017321Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:09:59.017355Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:09:59.116624Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:09:59.116649Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:09:59.618467Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:09:59.618495Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:09:59.727205Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14"), AnchoredSystemPathBuf("apps\\api\\next-env.d.ts"), AnchoredSystemPathBuf("apps\\api"), AnchoredSystemPathBuf("apps\\api\\tsconfig.json")}
+2025-09-14T12:09:59.727244Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("@wm/api"), path: AnchoredSystemPathBuf("apps\\api") }}))
+2025-09-14T12:09:59.929634Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:09:59.929670Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:00.023822Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:00.023860Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:00.230025Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:00.230055Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:00.324248Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:00.324282Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:00.418075Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:00.418108Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:00.622939Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:00.622969Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:00.716022Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:00.716054Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:00.918882Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:00.918907Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:01.029467Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:01.029496Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:01.123247Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:01.123281Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:01.217341Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\api"), AnchoredSystemPathBuf("apps\\api\\.next"), AnchoredSystemPathBuf("apps\\api\\.next\\package.json")}
+2025-09-14T12:10:01.217380Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/api"), path: AnchoredSystemPathBuf("apps\\api") }}))
+2025-09-14T12:10:01.317404Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:01.317431Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:01.423007Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:01.423033Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:01.627255Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:01.627293Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:01.817516Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\api\\.next\\server"), AnchoredSystemPathBuf("apps\\api\\.next\\static"), AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14"), AnchoredSystemPathBuf("apps\\api\\.next\\app-build-manifest.json"), AnchoredSystemPathBuf("apps\\api\\.next\\static\\chunks"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\middleware-build-manifest.js"), AnchoredSystemPathBuf("apps\\api\\.next\\build-manifest.json"), AnchoredSystemPathBuf("apps\\api\\.next\\static\\chunks\\polyfills.js"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\next-font-manifest.json"), AnchoredSystemPathBuf("apps\\api\\.next\\static\\development"), AnchoredSystemPathBuf("apps\\api\\.next\\static\\development\\_ssgManifest.js"), AnchoredSystemPathBuf("apps\\api\\.next"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\middleware-react-loadable-manifest.js"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\next-font-manifest.js"), AnchoredSystemPathBuf("apps\\api\\.next\\react-loadable-manifest.json"), AnchoredSystemPathBuf("apps\\api\\.next\\static\\development\\_buildManifest.js")}
+2025-09-14T12:10:01.817558Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("@wm/api"), path: AnchoredSystemPathBuf("apps\\api") }}))
+2025-09-14T12:10:02.175713Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\api\\.next\\server\\pages-manifest.json"), AnchoredSystemPathBuf("apps\\api\\.next\\types"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\middleware-manifest.json"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\app-paths-manifest.json"), AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14"), AnchoredSystemPathBuf("apps\\api\\.next\\server"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\server-reference-manifest.json"), AnchoredSystemPathBuf("apps\\api\\.next"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\interception-route-rewrite-manifest.js"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\server-reference-manifest.js"), AnchoredSystemPathBuf("apps\\api\\.next\\trace"), AnchoredSystemPathBuf("apps\\api\\.next\\types\\package.json")}
+2025-09-14T12:10:02.175745Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("@wm/api"), path: AnchoredSystemPathBuf("apps\\api") }}))
+2025-09-14T12:10:02.175810Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:02.224379Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\api\\.next\\react-loadable-manifest.json"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\next-font-manifest.js"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\middleware-build-manifest.js"), AnchoredSystemPathBuf("apps\\api\\.next\\app-build-manifest.json"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\middleware-react-loadable-manifest.js"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\next-font-manifest.json"), AnchoredSystemPathBuf("apps\\api\\.next\\static\\development\\_ssgManifest.js"), AnchoredSystemPathBuf("apps\\api\\.next\\build-manifest.json"), AnchoredSystemPathBuf("apps\\api\\.next\\static\\development\\_buildManifest.js")}
+2025-09-14T12:10:02.224415Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/api"), path: AnchoredSystemPathBuf("apps\\api") }}))
+2025-09-14T12:10:02.319013Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\api\\.next\\server\\middleware-react-loadable-manifest.js"), AnchoredSystemPathBuf("apps\\api\\.next\\app-build-manifest.json"), AnchoredSystemPathBuf("apps\\api\\.next\\static\\development\\_buildManifest.js"), AnchoredSystemPathBuf("apps\\api\\.next\\static\\development\\_ssgManifest.js")}
+2025-09-14T12:10:02.319044Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/api"), path: AnchoredSystemPathBuf("apps\\api") }}))
+2025-09-14T12:10:02.415887Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\api\\.next\\server\\next-font-manifest.json"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\middleware-build-manifest.js"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\next-font-manifest.js")}
+2025-09-14T12:10:02.415918Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/api"), path: AnchoredSystemPathBuf("apps\\api") }}))
+2025-09-14T12:10:02.447940Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:02.519348Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\api\\.next\\server\\server-reference-manifest.json"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\interception-route-rewrite-manifest.js"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\next-font-manifest.js"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\app-paths-manifest.json"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\next-font-manifest.json"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\pages-manifest.json"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\server-reference-manifest.js"), AnchoredSystemPathBuf("apps\\api\\.next\\types\\package.json"), AnchoredSystemPathBuf("apps\\api\\.next\\server\\middleware-manifest.json")}
+2025-09-14T12:10:02.519377Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/api"), path: AnchoredSystemPathBuf("apps\\api") }}))
+2025-09-14T12:10:02.617188Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\api\\.next\\trace")}
+2025-09-14T12:10:02.617218Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/api"), path: AnchoredSystemPathBuf("apps\\api") }}))
+2025-09-14T12:10:02.617288Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:03.325507Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web"), AnchoredSystemPathBuf("apps\\web\\next-env.d.ts"), AnchoredSystemPathBuf("apps\\web\\tsconfig.json")}
+2025-09-14T12:10:03.325552Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:03.420085Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web")}
+2025-09-14T12:10:03.420115Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:03.420156Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:03.526892Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\api\\.next\\cache")}
+2025-09-14T12:10:03.526921Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/api"), path: AnchoredSystemPathBuf("apps\\api") }}))
+2025-09-14T12:10:03.642558Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\api\\.next\\cache\\webpack\\client-development"), AnchoredSystemPathBuf("apps\\api\\.next\\cache\\webpack"), AnchoredSystemPathBuf("apps\\api\\.next\\cache\\webpack\\client-development\\index.pack.gz"), AnchoredSystemPathBuf("apps\\api\\.next\\cache"), AnchoredSystemPathBuf("apps\\api\\.next\\cache\\webpack\\client-development\\0.pack.gz_"), AnchoredSystemPathBuf("apps\\api\\.next"), AnchoredSystemPathBuf("apps\\api\\.next\\cache\\webpack\\client-development\\0.pack.gz"), AnchoredSystemPathBuf("apps\\api\\.next\\cache\\webpack\\client-development\\index.pack.gz_")}
+2025-09-14T12:10:03.642581Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/api"), path: AnchoredSystemPathBuf("apps\\api") }}))
+2025-09-14T12:10:03.642618Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:04.521331Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:04.521358Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:04.630743Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:04.630776Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:04.723682Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:04.723731Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:04.926355Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:04.926381Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:05.024400Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14"), AnchoredSystemPathBuf("apps\\web\\.next"), AnchoredSystemPathBuf("apps\\web\\.next\\package.json"), AnchoredSystemPathBuf("apps\\web")}
+2025-09-14T12:10:05.024434Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }, WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:05.226027Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:05.226061Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:05.319756Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:05.319790Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:05.523496Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:05.523534Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:05.617282Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\middleware-react-loadable-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\react-loadable-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\next-font-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\polyfills.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\development\\_buildManifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\next-font-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks"), AnchoredSystemPathBuf("apps\\web\\.next\\build-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\app-build-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\server"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\development"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\development\\_ssgManifest.js"), AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\middleware-build-manifest.js")}
+2025-09-14T12:10:05.617337Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }, WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:05.815820Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\trace"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\interception-route-rewrite-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\app-paths-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\types"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\pages-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\server-reference-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\middleware-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next"), AnchoredSystemPathBuf("apps\\web\\.next\\types\\package.json"), AnchoredSystemPathBuf("apps\\web\\.next\\server"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\server-reference-manifest.json")}
+2025-09-14T12:10:05.815845Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:05.815893Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:06.019525Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\server\\middleware-build-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\development\\_buildManifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\next-font-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\next-font-manifest.js"), AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14"), AnchoredSystemPathBuf("apps\\web\\.next\\build-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\app-build-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\development\\_ssgManifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\middleware-react-loadable-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\react-loadable-manifest.json")}
+2025-09-14T12:10:06.019554Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:06.019613Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:06.122878Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\server\\next-font-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\next-font-manifest.json"), AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\middleware-build-manifest.js")}
+2025-09-14T12:10:06.122943Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:06.123016Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:06.217031Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\server\\middleware-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\interception-route-rewrite-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\types\\package.json"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\pages-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\server-reference-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\server-reference-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\app-paths-manifest.json")}
+2025-09-14T12:10:06.217077Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:06.326634Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\server\\server-reference-manifest.js"), AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14"), AnchoredSystemPathBuf("apps\\web\\.next\\trace")}
+2025-09-14T12:10:06.326673Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:06.326760Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:06.420364Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:06.420393Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:06.624892Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:06.624923Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:06.718731Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:06.718760Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:06.921624Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:06.921653Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:07.031853Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:07.031884Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:07.127659Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:07.127688Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:07.317574Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:07.317606Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:07.427023Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:07.427067Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:07.630905Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:07.631159Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:07.725303Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:07.725330Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:07.929616Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:07.929670Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:08.022867Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:08.022904Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:08.117940Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:08.117985Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:08.321757Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:08.321789Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:08.416921Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:08.416952Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:08.622949Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:08.622983Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:08.717893Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:08.717942Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:08.923906Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:08.923937Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:09.018750Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:09.018790Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:09.222864Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:09.222896Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:09.317851Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\client-development"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\client-development\\0.pack.gz"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\client-development\\index.pack.gz_"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\client-development\\index.pack.gz"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\client-development\\0.pack.gz_"), AnchoredSystemPathBuf("apps\\web\\.next\\cache"), AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:09.317887Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:09.427995Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack"), AnchoredSystemPathBuf("apps\\web\\.next"), AnchoredSystemPathBuf("apps\\web\\.next\\cache")}
+2025-09-14T12:10:09.428030Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:09.428100Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:09.522027Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:09.522062Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:09.727331Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:09.727357Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:09.821702Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:09.821739Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:10.025610Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:10.025652Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:10.120941Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:10.120963Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:10.327085Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:10.327172Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:10.423059Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:10.423095Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:10.627190Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:10.627222Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:10.721352Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:10.721388Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:10.830468Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:10.830492Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:11.017670Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:11.017746Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:11.129208Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:11.129235Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:11.318161Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:11.318195Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:11.427162Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:11.427189Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:11.521839Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:11.521872Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:11.726513Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:11.726547Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:11.822609Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:11.822631Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:12.029004Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:12.029040Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:12.123168Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:12.123198Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:12.331317Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:12.331342Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:12.422417Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:12.422450Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:12.517739Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:12.517769Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:12.722441Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:12.722474Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:12.819102Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:12.819133Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:13.024040Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:13.024070Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:13.117772Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:13.117802Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:13.322606Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:13.322648Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:13.419208Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:13.419242Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:13.515738Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\cache\\swc"), AnchoredSystemPathBuf("apps\\web\\.next\\cache"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\swc\\plugins\\v7_windows_x86_64_0.106.15"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\swc\\plugins"), AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:13.515780Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }, WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:13.515855Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:13.731903Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:13.731933Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:13.826301Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:13.826335Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:14.029181Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:14.029217Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:14.230520Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:14.230554Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:14.326529Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:14.326560Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:14.419801Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:14.419835Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:14.625431Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:14.625461Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:14.720094Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:14.720124Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:14.925720Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:14.925754Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:15.020289Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:15.020335Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:15.227447Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:15.227481Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:15.321301Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:15.321341Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:15.526931Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:15.526964Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:15.729611Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:15.729643Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:15.823735Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:15.823763Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:16.016437Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:16.016459Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:16.231932Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:16.231961Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:16.326747Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:16.326780Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:16.530379Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:16.530417Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:16.623444Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:16.623473Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:16.825216Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:16.825251Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:16.919527Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:16.919551Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:17.027795Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:17.027826Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:17.216621Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:17.216653Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:17.422076Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:17.422109Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:17.626923Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:17.627027Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:17.721779Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:17.721812Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:17.819008Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:17.819041Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:18.018756Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:18.018790Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:18.128607Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:18.128639Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:18.316736Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:18.316761Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:18.427622Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:18.427656Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:18.630255Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:18.630288Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:18.726786Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:18.726818Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:18.820562Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:18.820600Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:19.027293Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:19.027327Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:19.121510Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:19.121549Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:19.325437Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:19.325504Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:19.419392Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:19.419423Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:19.519300Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:19.519330Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:19.625137Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:19.625168Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:19.719628Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:19.719663Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:19.815785Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:19.815816Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:20.017522Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:20.017561Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:20.129042Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:20.129072Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:20.318404Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:20.318438Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:20.428402Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:20.428425Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:20.616954Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:20.616981Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:20.728448Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:20.728488Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:20.917638Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:20.917667Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:21.029699Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:21.029730Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:21.124393Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:21.124422Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:21.327562Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:21.327596Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:21.422656Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:21.422688Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:21.628242Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:21.628275Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:21.722138Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\react-loadable-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\media\\e4af272ccee01ff0-s.p.woff2"), AnchoredSystemPathBuf("apps\\web\\.next\\static"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\css"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\app"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\media\\19cfc7226ec3afaa-s.woff2"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\media\\df0a9ae256c0569c-s.woff2"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\webpack.js"), AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\media\\c5fe6dc8356a8c31-s.woff2"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\webpack"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\media\\ba9851c3c22cd980-s.woff2"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\media\\21350d82a1f187e9-s.woff2"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\media"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\app-pages-internals.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\media\\8e9860b6e62d6359-s.woff2")}
+2025-09-14T12:10:21.722186Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }, WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:22.847710Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\css\\app\\layout.css"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\webpack\\webpack.5732c76b4707736c.hot-update.js"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\app\\page_client-reference-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\webpack\\app"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\middleware-react-loadable-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\webpack\\5732c76b4707736c.webpack.hot-update.json"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\webpack\\633457081244afec._.hot-update.json"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\media\\c5fe6dc8356a8c31-s.woff2"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\app"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\middleware-build-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\css"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\media\\e4af272ccee01ff0-s.p.woff2"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\main-app.js"), AnchoredSystemPathBuf("apps\\web\\.next\\react-loadable-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\development\\_ssgManifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\media\\8e9860b6e62d6359-s.woff2"), AnchoredSystemPathBuf("apps\\web\\.next\\trace"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\app"), AnchoredSystemPathBuf("apps\\web\\.next\\build-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\app\\page.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\media\\df0a9ae256c0569c-s.woff2"), AnchoredSystemPathBuf("apps\\web\\.next\\server"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\css\\app"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\app-pages-internals.js"), AnchoredSystemPathBuf("apps\\web\\.next\\app-build-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\webpack\\app\\layout.5732c76b4707736c.hot-update.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\development\\_buildManifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\webpack.js"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\next-font-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\media\\21350d82a1f187e9-s.woff2"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\webpack"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\media\\19cfc7226ec3afaa-s.woff2"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\next-font-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\media\\ba9851c3c22cd980-s.woff2"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\app\\layout.js")}
+2025-09-14T12:10:22.847753Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }, WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:22.847823Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:23.324927Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:23.324961Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:23.420202Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:23.420261Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:23.530395Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:23.530454Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:23.624259Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:23.624290Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:23.828299Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:23.828338Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:23.923073Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:23.923110Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:24.128907Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:24.128933Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:24.223633Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:24.223667Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:24.427357Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:24.427381Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:24.522268Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:24.522305Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:24.617103Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:24.617129Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:24.818234Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:24.818262Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:24.925861Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:24.925888Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:25.130825Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:25.130882Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:25.223409Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:25.223479Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:25.317783Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:25.317923Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:25.521115Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:25.521147Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:25.616809Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\server-development"), AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:25.616866Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:25.687672Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:25.726019Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack")}
+2025-09-14T12:10:25.726061Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:25.726163Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:25.820148Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:25.820184Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:25.929427Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:25.929459Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:26.117914Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\server-development\\0.pack.gz_"), AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\server-development\\index.pack.gz_")}
+2025-09-14T12:10:26.117951Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:26.565073Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\server-development\\index.pack.gz"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\server-development\\index.pack.gz_"), AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\server-development\\0.pack.gz"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\server-development\\0.pack.gz_"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\server-development")}
+2025-09-14T12:10:26.565112Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }, WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:26.565208Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:26.728743Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:26.728776Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:26.822450Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:26.822484Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:26.916861Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\build-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\development\\_buildManifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\app"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\webpack.js"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\next-font-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\app\\_not-found"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\webpack\\ae7edb96efbfa821.webpack.hot-update.json"), AnchoredSystemPathBuf("apps\\web\\.next\\react-loadable-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\middleware-react-loadable-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\next-font-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\development\\_ssgManifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\app\\_not-found\\page.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\app"), AnchoredSystemPathBuf("apps\\web\\.next\\app-build-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\app\\_not-found"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\webpack"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\app\\_not-found\\page_client-reference-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\app\\page_client-reference-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\middleware-build-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\webpack\\webpack.ae7edb96efbfa821.hot-update.js")}
+2025-09-14T12:10:26.916894Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:27.193063Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14"), AnchoredSystemPathBuf("apps\\web\\.next\\trace")}
+2025-09-14T12:10:27.193092Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:27.193165Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:27.326324Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\trace")}
+2025-09-14T12:10:27.326353Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:27.530783Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\trace")}
+2025-09-14T12:10:27.530823Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:27.720466Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\trace")}
+2025-09-14T12:10:27.720496Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:28.430066Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\fallback"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\fallback\\main.js"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\middleware-build-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\fallback\\pages\\_error.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\fallback\\react-refresh.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\fallback\\webpack.js"), AnchoredSystemPathBuf("apps\\web\\.next"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\fallback\\amp.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\fallback\\pages\\_app.js"), AnchoredSystemPathBuf("apps\\web\\.next\\fallback-build-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\fallback\\pages")}
+2025-09-14T12:10:28.430108Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:29.087542Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\trace")}
+2025-09-14T12:10:29.087571Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:29.087666Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:29.818119Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\server\\next-font-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\webpack\\a8958bf553104674.webpack.hot-update.json"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\main.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\pages"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\middleware-react-loadable-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\middleware-build-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\build-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\app\\_not-found\\page_client-reference-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\app\\page_client-reference-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\_error.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\pages\\_error.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\next-font-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\react-loadable-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\react-refresh.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\webpack.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\development\\_buildManifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\development\\_ssgManifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\webpack\\webpack.a8958bf553104674.hot-update.js"), AnchoredSystemPathBuf("apps\\web\\.next\\app-build-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\webpack"), AnchoredSystemPathBuf("apps\\web\\.next\\static\\chunks\\pages\\_app.js")}
+2025-09-14T12:10:29.818158Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:30.572902Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\server\\app\\_not-found\\page_client-reference-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\app\\page_client-reference-manifest.js"), AnchoredSystemPathBuf("apps\\web\\.next\\trace"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\next-font-manifest.json"), AnchoredSystemPathBuf("apps\\web\\.next\\server\\next-font-manifest.js")}
+2025-09-14T12:10:30.572938Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:30.573059Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:31.619764Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:31.619795Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:31.729466Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:31.729499Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:31.823666Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:31.823720Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:32.027657Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:32.027683Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:32.122621Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:32.122646Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:32.325874Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:32.325901Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:32.418579Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:32.418612Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:32.527920Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:32.527951Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:32.719027Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:32.719064Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:32.829406Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:32.829438Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:33.017074Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:33.017108Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:33.127319Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:33.127357Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:33.220812Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:33.220842Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:33.423869Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:33.423931Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:33.516853Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:33.516890Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:33.719794Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:33.719828Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:33.828945Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:33.828971Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:33.923445Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\client-development-fallback"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack"), AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:33.923472Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:33.989276Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:34.129243Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\client-development-fallback\\0.pack.gz_"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\client-development-fallback\\index.pack.gz_"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\client-development-fallback")}
+2025-09-14T12:10:34.129285Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:34.931419Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\client-development-fallback\\0.pack.gz"), AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\client-development-fallback"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\client-development-fallback\\index.pack.gz_"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\client-development-fallback\\0.pack.gz_"), AnchoredSystemPathBuf("apps\\web\\.next\\cache\\webpack\\client-development-fallback\\index.pack.gz")}
+2025-09-14T12:10:34.931450Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }, WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:34.931598Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-14T12:10:35.831177Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:35.831216Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:35.926153Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:35.926196Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:36.019746Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:36.019783Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:36.222582Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:36.222623Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:36.331040Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:36.331070Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:36.518425Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:36.518469Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:36.628716Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:36.628743Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:36.823041Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:36.823066Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:36.917851Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:36.917900Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:37.017485Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:37.017510Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:37.216788Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:37.216814Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:37.327292Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:37.327340Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:37.529933Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:37.529973Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:37.623966Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:37.623991Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:37.830201Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:37.830232Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:37.923417Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:37.923445Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:38.016484Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:38.016542Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:38.220905Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:38.220939Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:38.330880Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:38.330908Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:38.521413Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:38.521450Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:38.616116Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:38.616146Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:38.717139Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:38.717171Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:38.918736Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:38.918782Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:39.028656Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:39.028687Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:39.216193Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:39.216226Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:39.326162Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:39.326187Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:39.528192Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:39.528219Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:39.621376Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:39.621403Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:39.715886Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:39.715918Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:39.919451Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:39.919477Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:40.028378Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:40.028410Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:40.216295Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:40.216326Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:40.326867Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:40.326911Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:40.421242Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:40.421270Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:40.626965Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:40.626996Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:40.720488Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:40.720629Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:40.922198Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:40.922229Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:41.016507Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:41.016544Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:41.127239Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:41.127273Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:41.317108Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:41.317146Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:41.428399Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:41.428444Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:41.616848Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:41.616881Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:41.727121Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:41.727153Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:41.931968Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:41.932007Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:42.026318Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:42.026352Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:42.121133Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:42.121168Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:42.326268Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:42.326301Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:42.420573Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:42.420606Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:42.624542Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:42.624582Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:42.719054Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:42.719084Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:42.815431Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:42.815458Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:43.015967Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:43.016021Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:43.124644Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:43.124855Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:43.328409Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:43.328464Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:43.421299Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:43.421326Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:43.518353Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:43.518381Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:43.624123Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:43.624152Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:43.718195Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:43.718232Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:43.827188Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:43.827213Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:44.015576Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:44.015607Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:44.124983Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:44.125022Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:44.327700Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:44.327724Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:44.421450Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:44.421486Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:44.516520Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:44.516556Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:44.720067Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:44.720098Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:44.829321Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:44.829348Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:45.016484Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:45.016516Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:45.125978Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:45.126015Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:45.218173Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:45.218207Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:45.421258Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:45.421290Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:45.516958Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:45.516983Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:45.719934Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:45.719961Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:45.829444Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:45.829474Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:45.922779Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:45.922921Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:46.128384Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:46.128419Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:46.221614Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:46.221650Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:46.424949Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:46.424995Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:46.518188Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:46.518232Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:46.615972Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:46.615992Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:46.830456Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:46.830486Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:46.924419Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:46.924448Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:47.130594Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:47.130645Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:47.227014Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:47.227041Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:47.429043Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:47.429069Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:47.521139Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:47.521171Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:47.725215Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:47.725246Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:47.819324Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:47.819355Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:47.915484Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:47.915509Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:48.115628Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:48.115657Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:48.225340Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:48.225392Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:48.429607Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:48.429636Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:48.523638Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:48.523675Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:48.728693Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:48.728717Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:48.822335Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:48.822359Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:48.920450Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:48.920474Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:49.123428Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:49.123458Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:49.217547Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:49.217586Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:49.424345Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:49.424373Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:49.518408Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:49.518444Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:49.723153Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:49.723187Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:49.816882Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:49.816916Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:49.927414Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:49.927445Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:50.117898Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:50.117932Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:50.228209Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:50.228236Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:50.417876Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:50.417907Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:50.526990Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:50.527022Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:50.717589Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:50.717618Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:50.828361Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:50.828384Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:50.920735Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:50.920761Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:51.123038Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:51.123109Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:51.217405Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:51.217430Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:51.421101Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:51.421146Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:51.529494Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:51.529530Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:51.618977Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:51.619001Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:51.717021Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:51.717054Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:51.827020Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:51.827051Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:51.923297Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:51.923320Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:52.125970Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:52.126011Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:52.220186Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:52.220220Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:52.423349Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:52.423371Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:52.517922Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:52.517948Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:52.722306Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:52.722339Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:52.817451Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:52.817477Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:53.019379Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:53.019407Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:53.128912Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:53.128943Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:53.222340Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:53.222371Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:53.427520Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:53.427553Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:53.520347Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:53.520376Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:53.722987Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:53.723015Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:53.819354Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:53.819377Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:53.917757Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:53.917788Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:54.023032Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:54.023063Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:54.118298Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:54.118334Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:54.228404Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:54.228435Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:54.417214Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:54.417241Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:54.527362Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:54.527392Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:54.731522Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:54.731549Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:54.826212Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:54.826242Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:54.920857Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:54.920883Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:55.123379Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:55.123414Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:55.220030Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:55.220063Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:55.422431Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:55.422466Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:55.515785Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:55.515810Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:55.615740Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:55.615769Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:55.717468Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:55.717492Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:55.827231Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:55.827258Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:55.921830Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:55.921858Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:56.126383Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:56.126407Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:56.220443Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:56.220476Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:56.427301Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:56.427335Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:56.520973Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:56.521098Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:56.615473Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:56.615497Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:56.820358Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:56.820384Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:56.929176Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:56.929205Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:57.117705Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14")}
+2025-09-14T12:10:57.117738Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-14T12:10:57.218406Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next\\trace"), AnchoredSystemPathBuf(".turbo\\daemon\\2babb0e255758a51-turbo.log.2025-09-14"), AnchoredSystemPathBuf("apps\\api\\.next\\trace")}
+2025-09-14T12:10:57.218497Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@wm/api"), path: AnchoredSystemPathBuf("apps\\api") }, WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("@wm/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2025-09-14T12:10:57.243648Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun

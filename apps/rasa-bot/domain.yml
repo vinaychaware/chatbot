@@ -1,0 +1,103 @@
+version: '3.1'
+
+intents:
+  - greet
+  - goodbye
+  - affirm
+  - deny
+  - mood_great
+  - mood_unhappy
+  - bot_challenge
+  - learn_segregation_basics
+  - start_composting
+  - dispose_hazardous
+  - ulb_rules
+  - quiz_begin
+  - quiz_submit
+  - identify_item_by_text
+  - identify_item_by_image
+  - report_dump
+  - collection_schedule
+  - certificate_request
+  - ask_question
+
+entities:
+  - waste_type
+  - location
+  - ulb_code
+  - module_code
+  - language
+
+slots:
+  language:
+    type: text
+    influence_conversation: true
+    mappings:
+    - type: from_entity
+      entity: language
+  
+  ulb_code:
+    type: text
+    influence_conversation: true
+    mappings:
+    - type: from_entity
+      entity: ulb_code
+  
+  module_code:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: from_entity
+      entity: module_code
+  
+  current_module:
+    type: text
+    influence_conversation: false
+    mappings:
+    - type: custom
+
+responses:
+  utter_greet:
+  - text: "Hello! I'm your waste management assistant. How can I help you today?"
+  - text: "Hi there! Ready to learn about proper waste management? 🌱"
+
+  utter_goodbye:
+  - text: "Goodbye! Remember to segregate your waste properly!"
+  - text: "Bye! Keep making our environment cleaner! 🌍"
+
+  utter_iamabot:
+  - text: "I am a bot, powered by Rasa. I'm here to help you learn about waste management!"
+
+  utter_default:
+  - text: "I'm not sure I understand. You can ask me about waste segregation, composting, or take a quiz!"
+  
+  utter_segregation_intro:
+  - text: "Great! Let's learn about waste segregation. There are three main categories:\n\n🟢 **Wet Waste**: Food scraps, organic matter\n🔵 **Dry Waste**: Recyclables like paper, plastic\n🔴 **Hazardous Waste**: Batteries, electronics\n\nWould you like to start the WM101 training module?"
+
+  utter_composting_intro:
+  - text: "Composting is a fantastic way to manage organic waste! 🌱\n\nYou can compost:\n• Vegetable peels\n• Fruit scraps\n• Tea bags\n• Eggshells\n\nWould you like to learn the step-by-step process?"
+
+  utter_quiz_start:
+  - text: "Perfect! Let's test your knowledge. I'll start a quiz for you now."
+
+  utter_certificate_info:
+  - text: "You can earn certificates by completing training modules and passing quizzes with 70% or higher score. Would you like to see your current progress?"
+
+actions:
+  - action_training_start
+  - action_quiz_submit
+  - action_rag_answer
+  - action_ulb_rules
+  - action_vision_classify
+  - utter_greet
+  - utter_goodbye
+  - utter_iamabot
+  - utter_default
+  - utter_segregation_intro
+  - utter_composting_intro
+  - utter_quiz_start
+  - utter_certificate_info
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

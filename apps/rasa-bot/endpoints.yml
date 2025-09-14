@@ -1,0 +1,13 @@
+action_endpoint:
+  url: "http://localhost:5055/webhook"
+
+tracker_store:
+  type: redis
+  url: "redis://localhost:6379"
+  key_prefix: rasa
+  record_exp: 30000
+
+event_broker:
+  type: redis
+  url: "redis://localhost:6379"
+  key_prefix: rasa_event

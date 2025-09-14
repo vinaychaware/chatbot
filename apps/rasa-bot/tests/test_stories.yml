@@ -1,0 +1,41 @@
+version: '3.1'
+stories:
+- story: test waste segregation flow
+  steps:
+  - user: |
+      hello
+    intent: greet
+  - action: utter_greet
+  - user: |
+      I want to learn about waste segregation
+    intent: learn_segregation_basics
+  - action: utter_segregation_intro
+  - user: |
+      yes
+    intent: affirm
+  - action: action_training_start
+
+- story: test quiz flow
+  steps:
+  - user: |
+      start quiz
+    intent: quiz_begin
+  - action: utter_quiz_start
+  - user: |
+      submit my answers
+    intent: quiz_submit
+  - action: action_quiz_submit
+
+- story: test rag query
+  steps:
+  - user: |
+      how to dispose batteries
+    intent: ask_question
+  - action: action_rag_answer
+
+- story: test image classification
+  steps:
+  - user: |
+      I have uploaded an image
+    intent: identify_item_by_image
+  - action: action_vision_classify

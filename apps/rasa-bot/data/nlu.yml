@@ -1,0 +1,211 @@
+version: '3.1'
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - moin
+    - hey there
+    - let's go
+    - hey dude
+    - goodmorning
+    - goodevening
+    - good afternoon
+    - namaste
+    - namaskar
+
+- intent: goodbye
+  examples: |
+    - cu
+    - good by
+    - cee you later
+    - good night
+    - bye
+    - goodbye
+    - have a nice day
+    - see you around
+    - bye bye
+    - see you later
+    - alvida
+    - khuda hafiz
+
+- intent: affirm
+  examples: |
+    - yes
+    - y
+    - indeed
+    - of course
+    - that sounds good
+    - correct
+    - haan
+    - haan ji
+    - bilkul
+
+- intent: deny
+  examples: |
+    - no
+    - n
+    - never
+    - I don't think so
+    - don't like that
+    - no way
+    - not really
+    - nahi
+    - nahi ji
+
+- intent: mood_great
+  examples: |
+    - perfect
+    - great
+    - amazing
+    - feeling like a king
+    - wonderful
+    - I am feeling very good
+    - I am great
+    - I am amazing
+    - I am going to save the world
+    - super stoked
+    - extremely good
+    - so so perfect
+    - so good
+    - so perfect
+
+- intent: mood_unhappy
+  examples: |
+    - my day was horrible
+    - I am sad
+    - I don't feel very well
+    - I am disappointed
+    - super sad
+    - I'm so sad
+    - sad
+    - very sad
+    - unhappy
+    - not good
+    - not very good
+    - extremly sad
+    - so saad
+    - so sad
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot?
+    - are you a human?
+    - am I talking to a bot?
+    - am I talking to a human?
+
+- intent: learn_segregation_basics
+  examples: |
+    - I want to learn about waste segregation
+    - teach me about segregation
+    - how to segregate waste
+    - waste segregation
+    - how do I separate waste
+    - tell me about waste types
+    - what are the types of waste
+    - green bin blue bin red bin
+    - wet waste dry waste
+    - organic waste recyclable waste
+
+- intent: start_composting
+  examples: |
+    - I want to learn composting
+    - how to make compost
+    - home composting
+    - composting at home
+    - kitchen waste compost
+    - organic waste management
+    - how to compost kitchen scraps
+    - composting process
+
+- intent: dispose_hazardous
+  examples: |
+    - how to dispose hazardous waste
+    - where to throw batteries
+    - e-waste disposal
+    - toxic waste disposal
+    - electronic waste
+    - hazardous waste management
+    - where to dispose old phone
+    - medicine disposal
+
+- intent: ulb_rules
+  examples: |
+    - what are the local rules
+    - ULB rules
+    - municipal rules
+    - local waste management rules
+    - collection timings
+    - when is waste collected
+    - penalty for not segregating
+    - fine for littering
+
+- intent: quiz_begin
+  examples: |
+    - start quiz
+    - I want to take a quiz
+    - test my knowledge
+    - quiz time
+    - let's take a test
+    - start the test
+    - begin quiz
+
+- intent: quiz_submit
+  examples: |
+    - submit my answers
+    - I'm done with the quiz
+    - check my score
+    - finish quiz
+
+- intent: identify_item_by_text
+  examples: |
+    - what type of waste is [banana peel](waste_type)
+    - is [plastic bottle](waste_type) recyclable
+    - where should I throw [old battery](waste_type)
+    - [newspaper](waste_type) goes in which bin
+    - how to dispose [cooking oil](waste_type)
+
+- intent: identify_item_by_image
+  examples: |
+    - I have uploaded an image
+    - classify this image
+    - what is this waste item
+    - identify this waste
+    - analyze this photo
+
+- intent: report_dump
+  examples: |
+    - there is illegal dumping
+    - report garbage dump
+    - complaint about littering
+    - there is waste on the road
+
+- intent: collection_schedule
+  examples: |
+    - when is waste collected
+    - collection timings
+    - pickup schedule
+    - when do they collect garbage
+    - waste collection time
+
+- intent: certificate_request
+  examples: |
+    - I want a certificate
+    - generate my certificate
+    - issue certificate
+    - download certificate
+
+- intent: ask_question
+  examples: |
+    - I have a question
+    - can you help me
+    - I need information
+    - tell me about
+    - explain to me
+    - what is
+    - how does
